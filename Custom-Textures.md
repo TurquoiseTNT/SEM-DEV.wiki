@@ -1,5 +1,3 @@
-# Custom Textures
-
 ## Rubber Items
 The Red Balloons Texture is called: "baloon.png", yes it does have that misspelling.
 The Bouncy Ball is called: "bouncyball.png"
