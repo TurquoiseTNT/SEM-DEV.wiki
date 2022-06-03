@@ -13,4 +13,4 @@ TV Legs: "leg.png"
 TV Main Body: "tvmain.png"
 TV Placeholder: "tv_menu.png"
 
-## All Textures can be found in the main repository under the "textures" folder.
+All Textures can be found in the main repository under the "textures" folder.
